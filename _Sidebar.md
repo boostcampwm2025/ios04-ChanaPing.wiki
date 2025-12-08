@@ -5,8 +5,15 @@
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
 - [⚙️ 컨벤션]( )
 
+# 개발 기록
+
 # 회의록
 ## 1주차
 - [2025.12.08 (월)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.08-(월)-회의록)
 
-# 개발 기록
+# 데일리 스크럼
+## 1주차
+- [2025.12.09 (월)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.09-(월)-데일리-스크럼)
+- [2025.12.09 (화)]()
+- [2025.12.09 (수)]()
+- [2025.12.09 (목)]()

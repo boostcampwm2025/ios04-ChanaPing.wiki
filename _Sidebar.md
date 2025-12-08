@@ -3,7 +3,7 @@
 - [팀 빌딩](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/팀-빌딩)
 
 # 규칙
-- [🤝 그라운드 룰]( )
+- [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
 - [⚙️ 컨벤션]( )
 
 # 회의록

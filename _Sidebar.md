@@ -3,7 +3,7 @@
 - [📅 주간 일정](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/주간-일정)
 # 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
-- [⚙️ 컨벤션]( )
+- [🧱 Wiki 문서 템플릿](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/Wiki-문서-템플릿)
 
 # 개발 기록
 

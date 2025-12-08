@@ -1,5 +1,4 @@
 # 소개
-- [🛠️ 기술스택](https://github.com/boostcampwm2025/iOS05-BangBang/wiki/기술스택)
 - [팀 빌딩](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/팀-빌딩)
 
 # 규칙

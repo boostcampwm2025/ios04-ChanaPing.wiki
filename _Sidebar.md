@@ -1,6 +1,10 @@
 # 소개
+### 팀 소개
 - [👫 팀 빌딩](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/팀-빌딩)
 - [📅 주간 일정](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/주간-일정)
+
+### 프로젝트 소개
+- [💭 기획서](https://drive.google.com/file/d/1uZw5RIlEJakz6k7fdXJOcUvaBTWWr-7F/view?usp=share_link)
 
 # 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)

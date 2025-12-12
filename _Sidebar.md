@@ -5,6 +5,7 @@
 
 ### 프로젝트 소개
 - [💭 기획서](https://drive.google.com/file/d/1uZw5RIlEJakz6k7fdXJOcUvaBTWWr-7F/view?usp=share_link)
+- [🪧 기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
 
 # 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)

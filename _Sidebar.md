@@ -8,7 +8,8 @@
 - [🪧 기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
 
 # 규칙
-- [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
+- [🫱🏻‍🫲🏼 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
+- [📖 개발 가이드](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/개발-가이드)
 - [🧱 Wiki 문서 템플릿](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/(Temp)-Wiki-문서-템플릿)
 
 # 개발 기록

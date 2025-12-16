@@ -22,6 +22,7 @@
 
 ### 2주차
 - [2025.12.15 (월)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.15-(월)-회의록-‐-오전)
+- [2025.12.16 (화-오전)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.16-(화)-회의록-%E2%80%90-오전)
 
 # 데일리 스크럼
 ### 1주차

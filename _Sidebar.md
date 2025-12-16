@@ -26,8 +26,5 @@
 - [2025.12.16 (화-오전)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.16-(화)-회의록-%E2%80%90-오전)
 
 # 데일리 스크럼
-### 1주차
-- [2025.12.08 (월)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.09-(월)-데일리-스크럼)
-- [2025.12.09 (화)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.09-(화)-데일리-스크럼)
-- [2025.12.10 (수)]()
-- [2025.12.11 (목)]()
+### 2주차
+- [2025.12.17 (수)]()

@@ -31,7 +31,7 @@
 - [2025.12.18 (목-시니어 리뷰)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2025.12.18-(목)-시니어-리뷰)
 
 ### 3주차
-- [2026.01.05 (월)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2026.01.05-(월)-회의록)
+- [2026.01.05 (월-1차)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.05-(월%E2%80%901차))
 - [2025.01.06 (화)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2026.01.06-(화)-회의록)
 - [2025.01.07 (수)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.07-(수)-회의록)
 - [2025.01.08 (목)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.08-(목)-회의록)

@@ -14,6 +14,7 @@
 - [🧱 Wiki 문서 템플릿](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/(Temp)-Wiki-문서-템플릿)
 
 # 개발 기록
+- [도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 
 # 회의록
 ### 1주차

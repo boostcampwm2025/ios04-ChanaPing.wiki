@@ -2,7 +2,7 @@
 
 > 영원이 아닌 **지금 이 공간에 머문 순간**을 가볍게 흘려보내는 위치 기반 메시지 서비스
 
-<img width="1438" height="808" alt="머문썸넬" src="https://github.com/user-attachments/assets/4fa065e5-5f98-4f2d-9106-939ce93840b3" />
+<img width="1100" height="808" alt="머문썸넬" src="https://github.com/user-attachments/assets/4fa065e5-5f98-4f2d-9106-939ce93840b3" />
 
 ---
 

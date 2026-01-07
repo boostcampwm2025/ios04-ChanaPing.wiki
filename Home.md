@@ -2,7 +2,7 @@
 
 > 영원이 아닌 **지금 이 공간에 머문 순간**을 가볍게 흘려보내는 위치 기반 메시지 서비스
 
-<img width="1100" height="808" alt="머문썸넬" src="https://github.com/user-attachments/assets/4fa065e5-5f98-4f2d-9106-939ce93840b3" />
+<img width="900" alt="머문썸넬" src="https://github.com/user-attachments/assets/4fa065e5-5f98-4f2d-9106-939ce93840b3" />
 
 ---
 
@@ -63,7 +63,7 @@
   - 공간감을 느낄 수 있는 **3D/반추상 배경**
   - 말풍선(Message Bubble) 중심의 간단한 UI
 
-## 🧱 아키텍처 (간단 개요)
+## 🧱 아키텍처
 
 - **Presentation (iOS)**
   - SwiftUI 기반 View

@@ -16,6 +16,7 @@
 # 개발 기록
 - [도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 - [Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
+- [API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)
 
 # 회의록
 ### 1주차

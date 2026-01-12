@@ -17,6 +17,7 @@
 - [도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 - [Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
 - [API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)
+- [Supabase 세팅하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Supabase-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
 
 # 조사 기록
 - [서버 기술 조사 - 실시간 통신](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/서버-기술-조사-%E2%80%90-실시간-통신)

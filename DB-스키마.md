@@ -1,6 +1,5 @@
 
-<img width="1331" alt="Meomun" src="https://github.com/user-attachments/assets/955a0f82-8795-434a-8667-0abfd2ee11c1" />
-
+<img width="1331" alt="Meomun" src="https://github.com/user-attachments/assets/56e30e93-e0fb-4a07-9473-11ffb77add5d" />
 
 ```mermaid
 
@@ -32,6 +31,8 @@ erDiagram
       double latitude
       double longitude
       geography location
+      timestamptz expires_at
+      timestamptz deleted_at
     }
 
     SAVED_MESSAGES {

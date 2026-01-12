@@ -18,6 +18,9 @@
 - [Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
 - [API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)
 
+# 조사 기록
+- [서버 기술 조사 - 실시간 통신](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/서버-기술-조사-%E2%80%90-실시간-통신)
+
 # 회의록
 ### 1주차
 - [2025.12.08 (월)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.08-(월)-회의록)
@@ -46,12 +49,6 @@
 - [2025.01.14 (수)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.14-(수)-회의록)
 - [2025.01.15 (목)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.15-(목)-회의록)
 
-# 개인 공간
-## 하연 공간
-## 지연 공간
-## 대훈 공간
-## 👾 민우 공간
-- [서버 기술 조사 - 실시간 통신](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/서버-기술-조사-%E2%80%90-실시간-통신)
 # 데일리 스크럼
 ### 2주차
 - [2025.12.17 (수)]()

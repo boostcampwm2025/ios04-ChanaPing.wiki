@@ -41,7 +41,7 @@
 
 ## Table 추가
 
-- 테이블 추가하는 방법 : 메뉴에서 **`Table Editor`** 또는 **`SQL Editor`**를 이용
+- 테이블 추가하는 방법 : 메뉴에서 **`Table Editor`** 또는 **`SQL Editor`** 를 이용
 
 ### **`Table Editor`** : 쉽고 간단하게 UI로 테이블 추가 가능
 

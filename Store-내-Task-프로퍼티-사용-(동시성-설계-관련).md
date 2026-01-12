@@ -1,3 +1,5 @@
+> 작성자: 송지연
+
 ## Task 프로퍼티 사용 고민 정리 _동시성 설계 관련
 ### 1. 배경
 - Store.send(intent:)에 `@MainActor + async`를 붙여서 사용

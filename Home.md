@@ -77,3 +77,13 @@
 - **Data (진행 중)**
   - REST API / WebSocket 등을 통한 서버 연동 고려
   - 위치 기반 조회/등록 API
+
+## 🛖 개인 문서 공간
+
+[🐈 하연 공간](https://www.notion.so/stardust-echory-d47/2ca8f0d2345780e8b3f8fc96151958b0?source=copy_link)
+
+[🪼 지연 공간](https://www.notion.so/stardust-echory-d47/2cb8f0d2345780ee9c5fca7bc4533851?source=copy_link)
+
+[🐝 대훈 공간](https://www.notion.so/stardust-echory-d47/2cb8f0d234578032b5d6d3b3fff8fce6?source=copy_link)
+
+[🦦 민우 공간](https://www.notion.so/stardust-echory-d47/2cb8f0d2345780d2a475c61c674bfdb0?source=copy_link)

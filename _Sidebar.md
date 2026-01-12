@@ -40,6 +40,12 @@
 - [2025.01.07 (수)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.07-(수)-회의록)
 - [2025.01.08 (목)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.08-(목)-회의록)
 
+### 4주차
+- [2026.01.05 (월)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.12-(월)-회의록)
+- [2025.01.06 (화)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.13-(화)-회의록)
+- [2025.01.07 (수)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.14-(수)-회의록)
+- [2025.01.08 (목)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.15-(목)-회의록)
+
 # 개인 공간
 ## 하연 공간
 ## 지연 공간

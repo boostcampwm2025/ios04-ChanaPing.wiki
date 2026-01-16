@@ -48,7 +48,7 @@
 - [2026.01.12 (월)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.12-(월)-회의록)
 - [2025.01.13 (화)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.13-(화)-회의록)
 - [2025.01.14 (수)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.14-(수)-회의록)
-- [2025.01.15 (목)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.15-(목)-회의록)
+- [2025.01.16 (금)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.16-(금)-회고록)
 
 # 데일리 스크럼
 ### 2주차

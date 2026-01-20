@@ -22,7 +22,7 @@
 - [[RealtimeManager] 실시간 메시지 동기화 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[RealtimeManager]-실시간-메시지-동기화-구현)
 
 ### 메시지 작성 화면
-- [[SearchPlace] 장소 태그 검색 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[SearchPlace]-장소-태그-검색-구현)
+- [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
 
 ### 서버 공통
 - [[API] API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)

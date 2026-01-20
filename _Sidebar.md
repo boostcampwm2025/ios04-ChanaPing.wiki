@@ -1,4 +1,4 @@
-# 소개
+# 👋 소개
 ### 팀 소개
 - [👫 팀 빌딩](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/팀-빌딩)
 - [📅 주간 일정](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/주간-일정)
@@ -8,21 +8,30 @@
 - [🪧 기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
 - [🎨 UI 디자인](https://www.figma.com/design/OXOGbDZpejdaKqUn7HykGp/%EB%A8%B8%EB%AC%B8-design?node-id=9-2282&t=6xiTmwLKO0J4lXth-1)
 
-# 규칙
+# 🧩 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
 - [📖 개발 가이드](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/개발-가이드)
 - [🧱 Wiki 문서 템플릿](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/(Temp)-Wiki-문서-템플릿)
 
-# 개발 기록
-- [도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
-- [Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
-- [API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)
-- [Supabase 세팅하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Supabase-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
+# 🖋️ 개발 기록
+### 모델링 & 아키텍처
+- [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
+- [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
 
-# 조사 기록
+### 지도 화면
+- [[RealtimeManager] 실시간 메시지 동기화 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/실시간-메시지-동기화-구현)
+
+### 메시지 작성 화면
+- [[SearchPlace] 장소 태그 검색 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/장소-태그-검색-구현)
+
+### 서버 공통
+- [[API] API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)
+- [[Setting] Supabase 세팅하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Supabase-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
+
+# 📝 조사 기록
 - [서버 기술 조사 - 실시간 통신](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/서버-기술-조사-%E2%80%90-실시간-통신)
 
-# 회의록
+# 📆 회의록
 ### 1주차
 - [2025.12.08 (월)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.08-(월)-회의록)
 - [2025.12.09 (화-오전)](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/2025.12.09-(화)-회의록-‐-오전)
@@ -49,10 +58,6 @@
 - [2025.01.13 (화)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.13-(화)-회의록)
 - [2025.01.14 (수)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.14-(수)-회의록)
 - [2025.01.16 (금)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.16-(금)-회고록)
-
-# 데일리 스크럼
-### 2주차
-- [2025.12.17 (수)]()
 
 # 데모 자료
 - [2주차 프로토타입 데모]()

@@ -8,6 +8,8 @@
 - [🪧 기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
 - [🎨 UI 디자인](https://www.figma.com/design/OXOGbDZpejdaKqUn7HykGp/%EB%A8%B8%EB%AC%B8-design?node-id=9-2282&t=6xiTmwLKO0J4lXth-1)
 
+- [[Phase2] 기획 방향 변경_로컬 기반](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Phase2]-기획-방향-변경_로컬-기반)
+
 # 🧩 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
 - [📖 개발 가이드](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/개발-가이드)

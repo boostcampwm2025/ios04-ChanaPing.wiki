@@ -59,5 +59,8 @@
 - [2025.01.14 (수)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.14-(수)-회의록)
 - [2025.01.16 (금)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.16-(금)-회고록)
 
+### 5주차
+- [2026.01.19-20 (월-화)_위치기반서비스사업자신고 관련](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.19-20-(월-화)-회의록)
+
 # 데모 자료
 - [2주차 프로토타입 데모]()

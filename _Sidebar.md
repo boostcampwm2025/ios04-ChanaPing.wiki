@@ -19,6 +19,7 @@
 ### 모델링 & 아키텍처
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 - [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
+- [[Persistance] 영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
 
 ### 지도 화면
 - [[RealtimeManager] 실시간 메시지 동기화 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[RealtimeManager]-실시간-메시지-동기화-구현)

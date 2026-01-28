@@ -4,6 +4,9 @@
 - [📅 주간 일정](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/주간-일정)
 
 ### 프로젝트 소개
+#### ☁️ Phase 2 - local 머문
+- [기획 상세_로컬 기반](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Phase2]-기획-방향-변경_로컬-기반)
+
 <details>
         <summary> 🕥 Phase 1 - social 머문 </summary>
         <ul>
@@ -12,35 +15,36 @@
         </ul>
 </details>
 
-#### ☁️ Phase 2 - local 머문
-- [기획 방향 변경_로컬 기반](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Phase2]-기획-방향-변경_로컬-기반)
-
 # 🧩 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
 - [📖 개발 가이드](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/개발-가이드)
 - [🧱 Wiki 문서 템플릿](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/(Temp)-Wiki-문서-템플릿)
 
 # 🖋️ 개발 기록
-### 모델링 & 아키텍처
-- [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
-- [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
+### Phase2 - local 머문
 - [[Persistance] 영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
-
-### 지도 화면
-- [[RealtimeManager] 실시간 메시지 동기화 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[RealtimeManager]-실시간-메시지-동기화-구현)
-- [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
 - [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
 - [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
 - [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)
-
-
-### 메시지 작성 화면
 - [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
 - [[SearchPlace] 장소 태그 검색 페이지네이션 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[SearchPlace]-장소-태그-검색-페이지네이션-구현)
 
-### 서버 공통
-- [[API] API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)
-- [[Setting] Supabase 세팅하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Supabase-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
+
+### 공통
+- [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
+- [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
+- [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
+
+
+### Phase 1 - social 머문
+<details>
+        <summary> ⚠️ Deprecated: 기획 변경 전 문서입니다. 참고용 </summary>
+        <ul>
+            <li><a href="https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[RealtimeManager]-실시간-메시지-동기화-구현">[RealtimeManager] 실시간 메시지 동기화 구현</a></li>
+            <li><a href="https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link">[API] API 명세서(초안)</a></li>
+            <li><a href="https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Supabase-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0">[Setting] Supabase 세팅하기</a></li>
+        </ul>
+</details>
 
 # 📝 조사 기록
 - [서버 기술 조사 - 실시간 통신](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/서버-기술-조사-%E2%80%90-실시간-통신)

@@ -28,7 +28,7 @@
 
 ### 지도 화면
 - [[RealtimeManager] 실시간 메시지 동기화 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[RealtimeManager]-실시간-메시지-동기화-구현)
-- [좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
+- [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
 - [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
 - [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
 - [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)

@@ -27,8 +27,8 @@
 ### 메시지 작성 화면
 - [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
 - [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
-- [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)_타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
-- [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)_diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff 적용)
+- [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
+- [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff 적용)
 
 
 ### 서버 공통

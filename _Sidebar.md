@@ -4,11 +4,16 @@
 - [📅 주간 일정](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/주간-일정)
 
 ### 프로젝트 소개
-- [💭 기획서](https://drive.google.com/file/d/1uZw5RIlEJakz6k7fdXJOcUvaBTWWr-7F/view?usp=share_link)
-- [🪧 기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
-- [🎨 UI 디자인](https://www.figma.com/design/OXOGbDZpejdaKqUn7HykGp/%EB%A8%B8%EB%AC%B8-design?node-id=9-2282&t=6xiTmwLKO0J4lXth-1)
+<details>
+        <summary> 🕥 Phase 1 - social 머문 </summary>
+        <ul>
+            <li><a href="https://drive.google.com/file/d/1uZw5RIlEJakz6k7fdXJOcUvaBTWWr-7F/view?usp=share_link">기획서</a></li>
+            <li><a href="https://www.figma.com/design/OXOGbDZpejdaKqUn7HykGp/%EB%A8%B8%EB%AC%B8-design?node-id=9-2282&t=6xiTmwLKO0J4lXth-1">UI 디자인</a></li>
+        </ul>
+</details>
 
-- [[Phase2] 기획 방향 변경_로컬 기반](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Phase2]-기획-방향-변경_로컬-기반)
+#### ☁️ Phase 2 - local 머문
+- [기획 방향 변경_로컬 기반](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Phase2]-기획-방향-변경_로컬-기반)
 
 # 🧩 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)
@@ -71,5 +76,6 @@
 ### 5주차
 - [2026.01.19-20 (월-화)_위치기반서비스사업자신고 관련](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/2026.01.19-20-(월-화)-회의록)
 
-# 데모 자료
-- [2주차 프로토타입 데모]()
+# 🔬 자료실
+- [기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
+- [팀 노션 페이지](https://www.notion.so/stardust-echory-d47/2ca8f0d234578046b12ec82eefb1010b?source=copy_link)

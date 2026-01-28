@@ -26,6 +26,10 @@
 - [좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
 ### 메시지 작성 화면
 - [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
+- [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
+- [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)_타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
+- [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)_diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff 적용)
+
 
 ### 서버 공통
 - [[API] API 명세서(초안)](https://www.notion.so/stardust-echory-d47/2e28f0d2345780d88df8cf512ded6d1c?v=2e28f0d234578033ba44000cdfbbd206&source=copy_link)

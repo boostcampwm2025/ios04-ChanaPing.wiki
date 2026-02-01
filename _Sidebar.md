@@ -20,10 +20,16 @@
 - [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
 - [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)
 - [[Logic] 지도 뷰 근처 메시지 조회 로직](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Logic]-지도-뷰-근처-메시지-조회-로직)
+- [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
 - [[Map] 이미지 기반 지도 마커에 애니메이션 불어넣기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/이미지-기반-지도-마커에-애니메이션-불어넣기)
 
 ### 🌠 공간 화면
+- [[Space] RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)
+- [[Refactoring] SpaceView 파일 책임 분리](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-SpaceView-파일-책임-분리)
+
 ### 🎥 타임라인 화면
+- [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
+
 ### 💾 SwiftData
 - [[Persistance] SwiftData 구성 & 트러블 슈팅](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
 ### 🤔 ADR
@@ -34,14 +40,11 @@
 - [[SearchPlace] 장소 태그 검색 페이지네이션 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[SearchPlace]-장소-태그-검색-페이지네이션-구현)
 - [[Troubleshooting] MVI 패턴에서 Alert 경쟁상태(Race Condition) 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-MVI-패턴에서-Alert-경쟁상태(Rage-Condition)-이슈-해결)
 - [[Troubleshooting] 한글 입력 분리 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-한글-입력-분리-이슈-해결)
-- [[Refactoring] SpaceView 파일 책임 분리](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-SpaceView-파일-책임-분리)
-- [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
 - [[PathRecord] 경로 기록 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-기능-설계-&-구현)
-- [[Space] RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)
+
 ### 공통
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 - [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
-- [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
 - [[Reality Composer Pro] 3D 에셋 최적화 하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Reality-Composer-Pro]-3D-에셋-최적화-하기)  
 
 ### Phase 1 - social 머문

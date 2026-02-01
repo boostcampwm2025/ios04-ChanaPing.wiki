@@ -35,7 +35,7 @@
 - [[Refactoring] SpaceView 파일 책임 분리](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-SpaceView-파일-책임-분리)
 - [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
 - [[PathRecord] 경로 기록 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-기능-설계-&-구현)
-
+- [[Map] 이미지 기반 지도 마커에 애니메이션 불어넣기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/이미지-기반-지도-마커에-애니메이션-불어넣기)
 ### 공통
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 - [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))

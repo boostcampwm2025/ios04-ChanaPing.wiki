@@ -32,7 +32,7 @@
 - [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
 
 #### 💾 SwiftData
-- [[Persistance] SwiftData 구성 & 트러블 슈팅](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
+- [[Persistance] SwiftData 구성](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
 
 #### 🔎 장소 검색 화면
 - [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))

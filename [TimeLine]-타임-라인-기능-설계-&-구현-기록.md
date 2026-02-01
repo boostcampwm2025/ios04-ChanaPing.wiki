@@ -1,3 +1,6 @@
+> 작성자: 박하연  
+> 관련 PR: https://github.com/boostcampwm2025/ios04-ChanaPing/pull/275
+
 ## Time line 기능 : 저장된 기록을 타임라인 형식으로 모아보는 기능
 
 ### Time line 뷰

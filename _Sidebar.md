@@ -4,16 +4,9 @@
 - [📅 주간 일정](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/주간-일정)
 
 ### 프로젝트 소개
-#### ☁️ Phase 2 - local 머문
-- [기획 상세_로컬 기반](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Phase2]-기획-방향-변경_로컬-기반)
-
-<details>
-        <summary> 🕥 Phase 1 - social 머문 </summary>
-        <ul>
-            <li><a href="https://drive.google.com/file/d/1uZw5RIlEJakz6k7fdXJOcUvaBTWWr-7F/view?usp=share_link">기획서</a></li>
-            <li><a href="https://www.figma.com/design/OXOGbDZpejdaKqUn7HykGp/%EB%A8%B8%EB%AC%B8-design?node-id=9-2282&t=6xiTmwLKO0J4lXth-1">UI 디자인</a></li>
-        </ul>
-</details>
+#### [🎨 디자인](https://www.figma.com/design/OXOGbDZpejdaKqUn7HykGp/%EB%A8%B8%EB%AC%B8-design?node-id=9-2282&t=6xiTmwLKO0J4lXth-1)
+#### [☁️ Phase 2 - local 머문 기획](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Phase2]-기획-방향-변경_로컬-기반)
+#### [🕥 Phase 1 - social 머문 기획](https://drive.google.com/file/d/1uZw5RIlEJakz6k7fdXJOcUvaBTWWr-7F/view?usp=share_link)
 
 # 🧩 규칙
 - [🤝 그라운드 룰](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/그라운드-룰)

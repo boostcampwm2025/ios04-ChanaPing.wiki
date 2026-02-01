@@ -28,7 +28,8 @@
 - [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)
 - [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
 - [[SearchPlace] 장소 태그 검색 페이지네이션 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[SearchPlace]-장소-태그-검색-페이지네이션-구현)
-
+- [[Troubleshooting] MVI 패턴에서 Alert 경쟁상태(Race Condition) 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-MVI-패턴에서-Alert-경쟁상태(Rage-Condition)-이슈-해결)
+- [[Troubleshooting] 한글 입력 분리 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-한글-입력-분리-이슈-해결)
 
 ### 공통
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)

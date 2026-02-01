@@ -49,7 +49,7 @@
 #### 👊 트러블 슈팅
 - [[Troubleshooting] MVI 패턴에서 Alert 경쟁상태(Race Condition) 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-MVI-패턴에서-Alert-경쟁상태(Rage-Condition)-이슈-해결)
 - [[Troubleshooting] 한글 입력 분리 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-한글-입력-분리-이슈-해결)
-
+- [[Troubleshooting] SwiftData Predicate, context 상태 관리 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-SwiftData-Predicate,-context-상태-관리-이슈-해결)
 
 #### Phase 1 - social 머문
 <details>

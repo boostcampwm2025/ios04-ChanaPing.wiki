@@ -6,8 +6,6 @@
 ### 1개만 있을 때 (기본 줌 레벨 16)
 https://github.com/user-attachments/assets/d48071d1-4c2b-4853-8820-c79726e46b69
 
-- 줌 레벨 17, 18은 너무 확대당해서 어딘지 못알아보겠어서 16으로 조정했습니다 ㅎㅎ
-
 ### 비교적 가까이 모여있을 때
 <img width="482" height="794" alt="image" src="https://github.com/user-attachments/assets/784f37fc-f63b-4295-96cf-0f880b90a767" />
 

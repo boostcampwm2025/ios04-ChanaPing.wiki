@@ -1,4 +1,4 @@
-> 작성자: 박하연
+> 작성자: 박하연  
 > 관련 PR: https://github.com/boostcampwm2025/ios04-ChanaPing/pull/293
 
 ### Naver Map 카메라 뷰포트(BoundingBox) 계산

@@ -1,3 +1,6 @@
+> 작성자: 박하연
+> 관련 PR: https://github.com/boostcampwm2025/ios04-ChanaPing/pull/293
+
 ### Naver Map 카메라 뷰포트(BoundingBox) 계산
 #### 배경
 - UseCase에 BoundingBox 로직을 작성하다가, MapSDK에서 기능을 제공할 것 같다는 생각이 들었음

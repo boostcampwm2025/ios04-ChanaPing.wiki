@@ -1,4 +1,5 @@
 ## 문제 : 키 입력 시 한글 분리 이슈
+## 관련 PR : https://github.com/boostcampwm2025/ios04-ChanaPing/pull/243
 
 ### 원인 분석
 - IME(입력기) 조합 흐름 끊김
@@ -65,3 +66,5 @@ struct MessageTextEditor: View {
 ### 결과
 
 https://github.com/user-attachments/assets/b6a3988f-ae54-4b67-abe8-8dd0afb6c819
+
+

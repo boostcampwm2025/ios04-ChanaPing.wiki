@@ -1014,7 +1014,7 @@ private extension SpaceMaterialConfigurator {
 
 
 <details>
-<summary> <h3> 공간 관리 컨트롤러 코드 </h3> </summry>
+<summary> <h3> 공간 관리 컨트롤러 코드 </h3> </summary>
 
 ```swift
 import RealityKit
@@ -1203,45 +1203,6 @@ final class SpaceController {
 
 ## 결론
 
-### SpaceView의 최종 역할
-
-`SpaceView`는 이제 책임만 담당 
-
-1. **SwiftUI 화면 조립**
-    - `RealityView`
-    - Overlay UI (`WriteButton`)
-2. **Scene 이벤트 전달**
-    - View 등장 시 → `configureSpace`
-    - 메시지 변경 시 → `sync(messages:)`
-    - DragGesture → camera 입력 전달
-
-```swift
-RealityView { contentin
-    content.camera= .virtual
-    spaceController.configureSpace(content: content)
-}
-```
-
-→ View 코드에서 **Entity / Task / Synchronizer가 완전히 사라짐**
-
-### 효과
-
-- **SRP 완성**
-    - View = UI 조립 + 이벤트 전달
-    - Controller = Scene 상태 + 제어
-- **가독성 개선**
-    - SpaceView 읽으면 바로 이해 가능
-    - Scene 로직은 SpaceController 하나만 보면 됨
-- **스레드 안정성 확보**
-    - `@MainActor`를 Controller 경계에만 적용
-    - SwiftUI ↔ RealityKit 책임 경계 명확
-- **확장성**
-    - 이후:
-        - DayPart 변경
-        - Scene 리셋
-        - 메시지 애니메이션 정책 변경
-    - 모두 `SpaceController` 내부 변경으로 한정 가능
-
 
 ```swift
 import SwiftUI
@@ -1282,3 +1243,43 @@ struct SpaceView: View {
     }
 }
 ```
+
+### SpaceView의 최종 역할
+
+`SpaceView`는 이제 책임만 담당 
+
+1. **SwiftUI 화면 조립**
+    - `RealityView`
+    - Overlay UI (`WriteButton`)
+2. **Scene 이벤트 전달**
+    - View 등장 시 → `configureSpace`
+    - 메시지 변경 시 → `sync(messages:)`
+    - DragGesture → camera 입력 전달
+
+```swift
+RealityView { contentin
+    content.camera= .virtual
+    spaceController.configureSpace(content: content)
+}
+```
+
+→ View 코드에서 **Entity / Task / Synchronizer가 완전히 사라짐**
+
+### 효과
+
+- **SRP 완성**
+    - View = UI 조립 + 이벤트 전달
+    - Controller = Scene 상태 + 제어
+- **가독성 개선**
+    - SpaceView 읽으면 바로 이해 가능
+    - Scene 로직은 SpaceController 하나만 보면 됨
+- **스레드 안정성 확보**
+    - `@MainActor`를 Controller 경계에만 적용
+    - SwiftUI ↔ RealityKit 책임 경계 명확
+- **확장성**
+    - 이후:
+        - DayPart 변경
+        - Scene 리셋
+        - 메시지 애니메이션 정책 변경
+    - 모두 `SpaceController` 내부 변경으로 한정 가능
+

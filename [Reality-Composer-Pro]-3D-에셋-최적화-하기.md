@@ -1,3 +1,5 @@
+> 작성자: 박하연
+
 <h1>Reality Composer Pro (RCP)</h1>
 <ul>
 <li>코딩 없이(또는 최소화해서) 3D 장면/인터랙션/머티리얼(Shader Graph)을 제작하고, <strong>Xcode 빌드 과정에서 Reality 파일로 컴파일</strong>해 앱에 통합하는 제작 도구</li>

@@ -1,4 +1,4 @@
-> 작성자: 박하연. 
+> 작성자: 박하연  
 > 관련 PR: https://github.com/boostcampwm2025/ios04-ChanaPing/pull/243
 
 ## 문제 : 키 입력 시 한글 분리 이슈

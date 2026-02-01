@@ -40,7 +40,7 @@
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 - [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
 - [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
-
+- [[Reality Composer Pro] 3D 에셋 최적화 하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Reality-Composer-Pro]-3D-에셋-최적화-하기)  
 
 ### Phase 1 - social 머문
 <details>

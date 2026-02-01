@@ -6,7 +6,6 @@
 https://github.com/user-attachments/assets/9d36a106-cd3d-49d8-8472-c0159489e490
 
 
-
 ### 원인 분석
 - IME(입력기) 조합 흐름 끊김
     - 한글은 자음과 모음이 합쳐져 하나의 글자를 만드는 **조합형 문자**
@@ -19,6 +18,31 @@ https://github.com/user-attachments/assets/9d36a106-cd3d-49d8-8472-c0159489e490
         5. 이때 시스템은 **외부에서 텍스트가 수정**되었다고 판단하여, 입력기가 관리하던 **조합 버퍼를 초기화**
         6. 결국 조합 중이던 글자가 확정되어 버리고, 다음 글자는 새로운 글자로 시작되어 자음과 모음이 낱개로 나열
 
+```swift
+struct MessageTextEditor: View {
+    @Binding private var text: String
+    @FocusState private var isFocused: Bool
+
+    init(text: Binding<String>, ...) {
+        self._text = text
+    }
+
+    var body: some View {
+        // TextEditor는 로컬 상태인 $localText를 직접 바인딩
+        TextEditor(text: $text)
+            .focused($isFocused)
+            .onChange(of: text) { _, newValue in
+                if newValue.contains("\n") {
+                    text = newValue.replacingOccurrences(of: "\n", with: "")
+                    isFocused = false
+                    return
+                }
+                if newValue.count > maxCount {
+                   text = String(newValue.prefix(maxCount))
+                   }
+                }
+        }
+```
 
 ### 해결
 

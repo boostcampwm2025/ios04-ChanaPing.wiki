@@ -1,6 +1,7 @@
-> 작성자: 박하연
+> 작성자: 박하연  
+> 관련 PR: https://github.com/boostcampwm2025/ios04-ChanaPing/pull/260
 
-# 문제 : “작성 중 경고 알럿”에서 발생하는 경쟁 상태(Race Condition)
+## 문제 : “작성 중 경고 알럿”에서 발생하는 경쟁 상태(Race Condition)로 인해 알럿이 사라졌다가 다시 발생하는 현상
 
 https://github.com/user-attachments/assets/3a6d22ee-91f9-4157-9b78-7611a956fe51
 

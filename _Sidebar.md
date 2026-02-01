@@ -21,7 +21,12 @@
 - [🧱 Wiki 문서 템플릿](https://github.com/boostcampwm2025/ios04-boostcamp/wiki/(Temp)-Wiki-문서-템플릿)
 
 # 🖋️ 개발 기록
-### Phase2 - local 머문
+## Phase2 - local 머문
+### 🗺️ 지도 화면
+### 🌠 공간 화면
+### 🎥 타임라인 화면
+### 💾 SwiftData
+### 🤔 ADR
 - [[Persistance] 영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
 - [[Persistance] SwiftData 구성 & 트러블 슈팅](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
 - [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
@@ -36,6 +41,7 @@
 - [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
 - [[PathRecord] 경로 기록 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-기능-설계-&-구현)
 - [[Map] 이미지 기반 지도 마커에 애니메이션 불어넣기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/이미지-기반-지도-마커에-애니메이션-불어넣기)
+- [[Space] RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)
 ### 공통
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
 - [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))

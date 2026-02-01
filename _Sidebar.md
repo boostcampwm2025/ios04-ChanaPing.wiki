@@ -33,8 +33,8 @@
 - [[Troubleshooting] MVI 패턴에서 Alert 경쟁상태(Race Condition) 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-MVI-패턴에서-Alert-경쟁상태(Rage-Condition)-이슈-해결)
 - [[Troubleshooting] 한글 입력 분리 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-한글-입력-분리-이슈-해결)
 - [[Refactoring] SpaceView 파일 책임 분리](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-SpaceView-파일-책임-분리)
-- [[TimeLine] 타임 라인 기능 설계 & 구현 기록](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현-기록)
-- [[PathRecord] 경로 기록 뷰 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-뷰-구현)
+- [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
+- [[PathRecord] 경로 기록 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-기능-설계-&-구현)
 
 ### 공통
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)

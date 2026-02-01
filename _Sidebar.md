@@ -23,7 +23,7 @@
 # 🖋️ 개발 기록
 ### Phase2 - local 머문
 - [[Persistance] 영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
-- [[Persistance] SwiftData](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData)
+- [[Persistance] SwiftData 구성 & 트러블 슈팅](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData)
 - [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
 - [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
 - [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)

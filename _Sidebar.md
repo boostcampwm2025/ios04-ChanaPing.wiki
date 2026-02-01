@@ -16,16 +16,20 @@
 # 🖋️ 개발 기록
 ## Phase2 - local 머문
 ### 🗺️ 지도 화면
-### 🌠 공간 화면
-### 🎥 타임라인 화면
-### 💾 SwiftData
-### 🤔 ADR
-- [[Persistance] 영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
-- [[Persistance] SwiftData 구성 & 트러블 슈팅](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
 - [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
 - [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
 - [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)
 - [[Logic] 지도 뷰 근처 메시지 조회 로직](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Logic]-지도-뷰-근처-메시지-조회-로직)
+- [[Map] 이미지 기반 지도 마커에 애니메이션 불어넣기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/이미지-기반-지도-마커에-애니메이션-불어넣기)
+
+### 🌠 공간 화면
+### 🎥 타임라인 화면
+### 💾 SwiftData
+- [[Persistance] SwiftData 구성 & 트러블 슈팅](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
+### 🤔 ADR
+- [[Persistance] 영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
+
+
 - [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
 - [[SearchPlace] 장소 태그 검색 페이지네이션 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[SearchPlace]-장소-태그-검색-페이지네이션-구현)
 - [[Troubleshooting] MVI 패턴에서 Alert 경쟁상태(Race Condition) 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-MVI-패턴에서-Alert-경쟁상태(Rage-Condition)-이슈-해결)
@@ -33,7 +37,6 @@
 - [[Refactoring] SpaceView 파일 책임 분리](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-SpaceView-파일-책임-분리)
 - [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
 - [[PathRecord] 경로 기록 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-기능-설계-&-구현)
-- [[Map] 이미지 기반 지도 마커에 애니메이션 불어넣기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/이미지-기반-지도-마커에-애니메이션-불어넣기)
 - [[Space] RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)
 ### 공통
 - [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)

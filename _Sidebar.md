@@ -95,4 +95,3 @@
 
 # 🔬 자료실
 - [기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
-- [팀 노션 페이지](https://www.notion.so/stardust-echory-d47/2ca8f0d234578046b12ec82eefb1010b?source=copy_link)

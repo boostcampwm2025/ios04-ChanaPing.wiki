@@ -22,6 +22,7 @@
 - [[Logic] 지도 뷰 근처 메시지 조회 로직](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Logic]-지도-뷰-근처-메시지-조회-로직)
 - [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
 - [[Map] 이미지 기반 지도 마커에 애니메이션 불어넣기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/이미지-기반-지도-마커에-애니메이션-불어넣기)
+- [[Refactoring] MessageMarkerManager 책임 분리 리팩터링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-MessageMarkerManager-책임-분리-리팩터링)
 
 #### 🌠 공간 화면
 - [[Space] RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)

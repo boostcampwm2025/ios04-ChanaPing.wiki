@@ -21,7 +21,7 @@
 - [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)
 - [[Logic] 지도 뷰 근처 메시지 조회 로직](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Logic]-지도-뷰-근처-메시지-조회-로직)
 - [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
-- [[Map] 이미지 기반 지도 마커에 애니메이션 불어넣기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/이미지-기반-지도-마커에-애니메이션-불어넣기)
+- [[Map] 지도 마커가 이미지만 지원한다고? 그럼 애니메이션은?!](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/지도-마커가-이미지만-지원한다고%3F-그럼-애니메이션은%3F!)
 - [[Refactoring] MessageMarkerManager 책임 분리 리팩터링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-MessageMarkerManager-책임-분리-리팩터링)
 - [[Map] CoreGraphics로 애니메이션 렌더링 파이프라인 최적화 도전하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/CoreGraphics로-애니메이션-렌더링-파이프라인-최적화-도전하기)
 

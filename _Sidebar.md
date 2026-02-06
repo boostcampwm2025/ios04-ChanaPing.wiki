@@ -16,37 +16,37 @@
 # 🖋️ 개발 기록
 ## Phase2 - local 머문
 #### 🗺️ 지도 화면
-- [[Rendering] 1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
-- [[Rendering] 2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
-- [[Rendering] 3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)
-- [[Logic] 지도 뷰 근처 메시지 조회 로직](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Logic]-지도-뷰-근처-메시지-조회-로직)
-- [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
-- [[Map] 지도 마커가 이미지만 지원한다고? 그럼 애니메이션은?!](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/지도-마커가-이미지만-지원한다고%3F-그럼-애니메이션은%3F!)
-- [[Refactoring] MessageMarkerManager 책임 분리 리팩터링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-MessageMarkerManager-책임-분리-리팩터링)
-- [[Map] CoreGraphics로 애니메이션 렌더링 파이프라인 최적화 도전하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BMap%5D-CoreGraphics로-애니메이션-렌더링-파이프라인-최적화-도전하기)
+- [1. MessageBubble 레이아웃 조정](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-1.-MessageBubble-레이아웃-조정)
+- [2. MessageBubble 마커 렌더링 이슈 해결 (1)-타이밍](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-2.-MessageBubble-마커-렌더링-이슈-해결-(1)_타이밍)
+- [3. MessageBubble 마커 렌더링 이슈 해결 (2)-diff 적용](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Rendering]-3.-MessageBubble-마커-렌더링-이슈-해결-(2)_diff-적용)
+- [지도 뷰 근처 메시지 조회 로직](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Logic]-지도-뷰-근처-메시지-조회-로직)
+- [좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
+- [지도 마커가 이미지만 지원한다고? 그럼 애니메이션은?!](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/지도-마커가-이미지만-지원한다고%3F-그럼-애니메이션은%3F!)
+- [MessageMarkerManager 책임 분리 리팩터링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-MessageMarkerManager-책임-분리-리팩터링)
+- [CoreGraphics로 애니메이션 렌더링 파이프라인 최적화 도전하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BMap%5D-CoreGraphics로-애니메이션-렌더링-파이프라인-최적화-도전하기)
 
 #### 🌠 공간 화면
-- [[Space] RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)
-- [[Refactoring] SpaceView 파일 책임 분리](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-SpaceView-파일-책임-분리)
-- [[Reality Composer Pro] 3D 에셋 최적화 하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Reality-Composer-Pro]-3D-에셋-최적화-하기)  
+- [RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)
+- [SpaceView 파일 책임 분리](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-SpaceView-파일-책임-분리)
+- [Reality Composer - Pro 3D 에셋 최적화 하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Reality-Composer-Pro]-3D-에셋-최적화-하기)  
 
 #### 🎥 타임라인 화면
-- [[TimeLine] 타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
+- [타임 라인 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[TimeLine]-타임-라인-기능-설계-&-구현)
 
 #### 💾 SwiftData
-- [[Persistance] SwiftData 구성](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
+- [SwiftData 구성](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Persistance]-SwiftData-구성-&-트러블-슈팅)
 
 #### 🔎 장소 검색 화면
-- [[SearchPlace] 장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
-- [[SearchPlace] 장소 태그 검색 페이지네이션 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[SearchPlace]-장소-태그-검색-페이지네이션-구현)
+- [장소 태그 검색 구현 (+Store 관리)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSearchPlace%5D-장소-태그-검색-구현-(--store-관리))
+- [장소 태그 검색 페이지네이션 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[SearchPlace]-장소-태그-검색-페이지네이션-구현)
 
 #### 🧭 경로 기록 화면
-- [[PathRecord] 경로 기록 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-기능-설계-&-구현)
+- [경로 기록 기능 설계 & 구현](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[PathRecord]-경로-기록-기능-설계-&-구현)
 
 #### 🤔 ADR
-- [[Persistance] 영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
-- [[Modeling] 도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
-- [[Architecture] Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
+- [영속성(로컬 저장) 기술 선택](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/영속성(로컬-저장)-기술-선택)
+- [도메인 데이터 모델링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/데이터-모델링)
+- [MVI Store 내 Task 프로퍼티 사용 (동시성 설계 관련)](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/Store-내-Task-프로퍼티-사용-(동시성-설계-관련))
 
 #### 👊 트러블 슈팅
 - [MVI 패턴에서 Alert 경쟁상태(Race Condition) 이슈 해결](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Troubleshooting]-MVI-패턴에서-Alert-경쟁상태(Rage-Condition)-이슈-해결)

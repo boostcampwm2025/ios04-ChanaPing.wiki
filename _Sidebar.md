@@ -23,7 +23,7 @@
 - [[Latlng] 좌표 그룹화를 위한 위/경도 정밀도 선택하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/좌표-그룹화를-위한-위-경도-정밀도-선택하기)
 - [[Map] 지도 마커가 이미지만 지원한다고? 그럼 애니메이션은?!](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/지도-마커가-이미지만-지원한다고%3F-그럼-애니메이션은%3F!)
 - [[Refactoring] MessageMarkerManager 책임 분리 리팩터링](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/[Refactoring]-MessageMarkerManager-책임-분리-리팩터링)
-- [[Map] CoreGraphics로 애니메이션 렌더링 파이프라인 최적화 도전하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/CoreGraphics로-애니메이션-렌더링-파이프라인-최적화-도전하기)
+- [[Map] CoreGraphics로 애니메이션 렌더링 파이프라인 최적화 도전하기](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BMap%5D-CoreGraphics로-애니메이션-렌더링-파이프라인-최적화-도전하기)
 
 #### 🌠 공간 화면
 - [[Space] RealityView vs ARView](https://github.com/boostcampwm2025/ios04-ChanaPing/wiki/%5BSpace%5D-RealityView-vs-ARView)

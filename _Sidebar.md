@@ -97,3 +97,4 @@
 
 # 🔬 자료실
 - [기획 데모 자료](https://drive.google.com/file/d/1dRGhinnNfcbCeCp4VCIf1A-entGHFveX/view?usp=share_link)
+- [최종 발표 자료](https://drive.google.com/file/d/1kKZ0yfz9QFHg96ooQYl_NbhlAqrVzb0n/view?usp=sharing)

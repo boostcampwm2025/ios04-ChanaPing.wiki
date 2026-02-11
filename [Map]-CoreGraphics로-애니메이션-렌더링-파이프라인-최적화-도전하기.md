@@ -1,5 +1,5 @@
 > 작성자: 제민우  
-> 관련 PR: 
+> 관련 PR: https://github.com/boostcampwm2025/ios04-ChanaPing/pull/379 
 
 
 # 1. 배경

@@ -132,7 +132,7 @@ CoreGraphics 렌더링 과정에서 최적화 할 방법을 고민하던 중 **S
 |diff + 캐싱 전|<img width=100% src="https://github.com/user-attachments/assets/e7c651bc-e3aa-4521-a448-a3a8f5890561" />|  
 |diff + 캐싱 후|<img width=100% src="https://github.com/user-attachments/assets/a5d120b6-5336-4a79-a28c-cf88e4904f5a" />|
 
-또한 첫 번째 시도와 비교했을 때, CPU 사용 패턴이 간헐적으로 개선 되었음을 확인할 수 있습니다.
+또한 CoreGraphics만 적용했을 때와 비교하여, 캐시 히트 시 렌더링을 생략하면서 CPU 사용이 매 프레임 연속적인 패턴에서 간헐적인 패턴으로 개선되었습니다.
 
 # 5. 최종 결과
 
